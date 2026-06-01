@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --amarelo: #FFD700;
+  --verde: #006600;
+  --dark: #0a0a0a;
+  --dark-card: #111111;
+  --dark-border: #1e1e1e;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFD700;
+  border-radius: 2px;
+}
+
+.player-card {
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.player-card:hover {
+  transform: translateY(-4px);
+  border-color: #FFD700;
+}
+
+.filter-btn.active {
+  background-color: #FFD700;
+  color: #0a0a0a;
+  border-color: #FFD700;
+}
+
+.filter-btn:not(.active):hover {
+  border-color: #FFD700;
+  color: #FFD700;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #FFD700;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #FFD700;
+}
+
+.copa-card:hover {
+  border-color: #FFD700;
+  transform: translateY(-4px);
+}
